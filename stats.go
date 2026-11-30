@@ -42,7 +42,7 @@ func computeStats(rows []Row, q StatsQuery) ([]Row, []string, error) {
 	// Group rows.
 	type group struct {
 		key    string
-		sample Row   // first row of group (for by-field values)
+		sample Row // first row of group (for by-field values)
 		rows   []Row
 	}
 	var groupOrder []string

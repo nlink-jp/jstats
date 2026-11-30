@@ -123,7 +123,7 @@ func TestParseExpr_CaseInsensitive(t *testing.T) {
 func TestParseExpr_Errors(t *testing.T) {
 	cases := []string{
 		"unknown_func(x)",
-		"avg()",    // empty field
+		"avg()",   // empty field
 		"p999(x)", // percentile out of range
 	}
 	for _, expr := range cases {
