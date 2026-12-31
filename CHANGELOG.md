@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Release archives no longer contain the absolute paths of the machine that built
   them (`go build -trimpath`), and `make verify-release` refuses an
   archive that does.
+- Linux archives record `root:root` as the owner of every file. They named the
+  account that built them.
 
 ## [1.2.1] - 2026-11-14
 
