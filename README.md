@@ -13,7 +13,7 @@ unzip jstats-<version>-<os>-<arch>.zip
 mv jstats /usr/local/bin/
 ```
 
-Or build from source (requires Go 1.27.4+):
+Or build from source (requires Go 1.27.5+):
 
 ```sh
 go install github.com/nlink-jp/jstats@latest
